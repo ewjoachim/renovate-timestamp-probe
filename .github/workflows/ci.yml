@@ -1,0 +1,11 @@
+name: CI
+on: [push]
+jobs:
+  pinned-old:
+    runs-on: ubuntu-22.04
+    steps:
+      - run: lsb_release -a
+  floating:
+    runs-on: ubuntu-latest
+    steps:
+      - run: lsb_release -a

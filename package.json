@@ -1,0 +1,9 @@
+{
+  "name": "renovate-timestamp-probe",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "clipboard": "2.0.6",
+    "lodash": "4.17.20"
+  }
+}
